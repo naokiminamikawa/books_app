@@ -1,0 +1,19 @@
+current directory: /mnt/c/Users/NaokiMinamikawa/my_web_apps/books_app/vendor/bundle/ruby/3.3.0/gems/debug-1.11.1/ext/debug
+/usr/bin/ruby3.3 -I/usr/lib/ruby/vendor_ruby extconf.rb
+creating Makefile
+
+current directory: /mnt/c/Users/NaokiMinamikawa/my_web_apps/books_app/vendor/bundle/ruby/3.3.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260518-1224-v4dwgw sitelibdir\=./.gem.20260518-1224-v4dwgw clean
+
+current directory: /mnt/c/Users/NaokiMinamikawa/my_web_apps/books_app/vendor/bundle/ruby/3.3.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260518-1224-v4dwgw sitelibdir\=./.gem.20260518-1224-v4dwgw
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /mnt/c/Users/NaokiMinamikawa/my_web_apps/books_app/vendor/bundle/ruby/3.3.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260518-1224-v4dwgw sitelibdir\=./.gem.20260518-1224-v4dwgw install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20260518-1224-v4dwgw/debug
+
+current directory: /mnt/c/Users/NaokiMinamikawa/my_web_apps/books_app/vendor/bundle/ruby/3.3.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260518-1224-v4dwgw sitelibdir\=./.gem.20260518-1224-v4dwgw clean
