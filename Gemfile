@@ -67,6 +67,6 @@ end
 
 gem "awesome_print"
 
-gem 'carrierwave', '~> 3.0'
+gem 'carrierwave', '~> 3.1'
 
 gem 'mimemagic'
